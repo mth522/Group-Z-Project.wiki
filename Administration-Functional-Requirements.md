@@ -1,4 +1,3 @@
-Admin users:
 Jesse Hall 130 (Dean) :
 	View user’s FERPA score
 	View user’s form to see if they can access the information
