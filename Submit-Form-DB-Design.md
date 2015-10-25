@@ -1,1 +1,1 @@
-![ERD](web.missouri.edu/~acbgf8/Github/ERD.png)
+![ERD](http://web.missouri.edu/~acbgf8/Github/ERD.png)
