@@ -1,0 +1,1 @@
+![](file:///C:/Users/Alex/Desktop/architecture.png)
