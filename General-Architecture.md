@@ -1,1 +1,1 @@
-![](file:///C:/Users/Alex/Desktop/architecture.png)
+![](http://s24.postimg.org/4o99qwwsl/architecture.png)
