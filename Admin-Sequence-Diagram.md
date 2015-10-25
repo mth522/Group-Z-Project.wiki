@@ -1,1 +1,1 @@
-![Admin Sequence Diagram](https://drive.google.com/file/d/0B4ZLKGW0YOA9UjZkcDJqSGZ3YXc/view?usp=sharing)
+![Admin Sequence Diagram](https://github.com/mth522/Group-Z-Project/blob/master/AdminSequenceDiagram.png)
