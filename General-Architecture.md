@@ -1,1 +1,1 @@
-![](http://s29.postimg.org/h95iv6c6r/architecture_2.png)
+![](http://s14.postimg.org/y0yqu8j81/architecture_3.png)
