@@ -1,0 +1,1 @@
+![User Sequence Diagram](https://github.com/cwj3m4/Group-Z-Project/blob/master/UserSequenceDiagram.png)
