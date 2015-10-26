@@ -1,1 +1,1 @@
-/Users/connowes/Software Eng./User_Sequence_Diagram.png
+![](https://github.com/cwj3m4/Group-Z-Project/blob/master/User_Sequence_Diagram.png)
