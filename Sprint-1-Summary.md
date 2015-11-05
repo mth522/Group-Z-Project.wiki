@@ -2,7 +2,7 @@
 
 ***
 
-_Week 1 To-DO_
+## _Week 1 To-DO_
 * Organization -> Sprint Doc- Maria Haag
 * Organization -> GIT Repo- Maria Haag
 
@@ -22,3 +22,6 @@ _Week 1 To-DO_
 * LOGIC- Connect Login UI to Login DB-> Connor James
 * LOGIC- Connect Create Account UI to Bio DB -> Week 2 Sprint
 * LOGIC- Connect Submitted Form to Submitted Form DB -> Week 2 Sprint
+
+### Week 1 General Feedback
+The group is very good about meeting, but we need to make sure to do a better job with up-front organization.  So assigning specific tasks to people to make sure we avoid overlap.
