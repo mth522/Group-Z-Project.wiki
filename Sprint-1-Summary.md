@@ -1,23 +1,23 @@
 # **SPRINT 1**
 ***
-1. Sprint Doc- DONE
-2. Organize GIT Repo- DONE
-3. Framework on Github- DONE Student Information Request
+1. Sprint Doc- Maria Haag
+2. Organize GIT Repo- Maria Haag
+3. Framework/Environment Setup- Alex Berger, Chris Carter, Maria Haag, Adam Newland
 
 ***
 
 _GOALS_
-* UI- "Digitize" Login Page- Strictly Front End
-* UI- "Digitize" Create Account Page- Strictly Front End 
-* UI- "Digitize" Application Request Form
-* UI- "Digitize" Request Options Page
-* UI- "Digitize" Long Page
+* UI- Create homepage- Strictly Front End-> Austin Guffey
+* UI- "Digitize" Login Page- Strictly Front End-> Burhan Ali
+* UI- "Digitize" Create Account Page- Strictly Front End -> Austin Guffey
+* UI- "Digitize" Application Request Form-Strictly Front End -> Alex Matseshe
+* UI- "Digitize" Request Options Page- Strictly Front End -> Alex Matseshe
 
-* DB- Login DB
-* DB- Bio DB
-* DB- Submitted Form DB
-* DB- Admin DB
+* DB- Login DB -> Chris Carter 
+* DB- Bio DB -> Chris Carter
+* DB- Submitted Form DB -> Chris Carter
+* DB- Admin DB -> Chris Carter
 
-* LOGIC- Connect Login UI to Login DB
-* LOGIC- Connect Create Account UI to Bio DB
-* LOGIC- Connect Submitted Form to Submitted Form DB
+* LOGIC- Connect Login UI to Login DB-> Connor James
+* LOGIC- Connect Create Account UI to Bio DB -> Week 2 Sprint
+* LOGIC- Connect Submitted Form to Submitted Form DB -> Week 2 Sprint
