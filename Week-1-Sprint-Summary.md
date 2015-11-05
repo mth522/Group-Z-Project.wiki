@@ -18,6 +18,8 @@ Adam Newland - Spent many hours trying to figure out vagrant and proper installa
 
 Connor James - Spent time working on the backend logic for the login and account creation pages. Also making suggestions regarding table elements in the database.sql file.
 
+Austin Guffey - Configured Byet account. Created account.php and home.php. They are functional, but not exactly aesthetically pleasing quite yet.
+
 ## **Meetings**
  We met 6 times  
  
