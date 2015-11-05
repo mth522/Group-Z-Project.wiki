@@ -6,7 +6,7 @@
 * Organization -> Sprint Doc- Maria Haag
 * Organization -> GIT Repo- Maria Haag
 
-*Environment/Framework Setup -> Alex Berger, Chris Carter, Maria Haag, Adam Newland
+* Environment/Framework Setup -> Alex Berger, Chris Carter, Maria Haag, Adam Newland
 
 * UI- Create homepage- Strictly Front End-> Austin Guffey
 * UI- "Digitize" Login Page- Strictly Front End-> Burhan Ali
