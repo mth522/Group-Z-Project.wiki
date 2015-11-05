@@ -1,10 +1,16 @@
-PHP and HTML for web pages:
+**PHP and HTML pages**
 
 Austin Guffey
-Burhan Ali
-Alex Matseshe
+***
 
-Database creation and framework:
+Alex Matseshe
+***
+
+Burhan Ali
+***
+
+
+**Database creation and framework**
 
 Chris Carter
 Adam Newland
