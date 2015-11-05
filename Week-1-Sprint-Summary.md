@@ -1,7 +1,5 @@
 ## **PHP and HTML pages**
 
-Austin Guffey, Alex Matseshe, Burhan Ali
-
 Ales Matseshe created the requests.html and myZou.html 
 
 Burhan Ali created the login.html 
