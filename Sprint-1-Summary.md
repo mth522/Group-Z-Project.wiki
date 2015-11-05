@@ -1,7 +1,4 @@
-**SPRINT 1**
-Meeting 1: October 27, 2015 @ **5:30 PM**
-Attendees: Adam Newland, Burhan Ali, Connor James, Chris Carter, Alex Matseshe, Alex Berger, Maria Haag**
-
+# **SPRINT 1**
 ***
 1. Sprint Doc- DONE
 2. Organize GIT Repo- DONE
