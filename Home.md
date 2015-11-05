@@ -7,3 +7,4 @@ MU SIS has requested an electronic means of entering security requests that acco
 
 ### **CONTENT LINKS**
 [Group Role Summary](https://github.com/mth522/Group-Z-Project/wiki/Team-and-Role-Summary)
+[Exercise 2](https://github.com/mth522/Group-Z-Project/wiki/Team-Z-Exercise-2)
