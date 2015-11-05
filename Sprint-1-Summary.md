@@ -22,4 +22,4 @@
 
 
 ### Week 1 General Feedback
-The group is very good about meeting, but we need to make sure to do a better job with up-front organization.  So assigning specific tasks to people to make sure we avoid overlap.
+The group is very good about meeting, but we need to make sure to do a better job with up-front organization.  Specifically, assigning tasks to people to make sure we avoid overlap.
