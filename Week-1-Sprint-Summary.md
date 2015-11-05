@@ -32,24 +32,24 @@ Austin Guffey - Configured Byet account. Created account.php and home.php. They 
 
 ## **Meeting Location/Time**
 *Ellis (First floor)
-Monday, October 26th 2015
-From 5-7pm
+ Monday, October 26th 2015
+ From 5-7pm
 
 *Ellis (room 3D61)
-Tuesday, October 27th 2015
-From 5-7pm
+ Tuesday, October 27th 2015
+ From 5-7pm
 
 *Ellis (room 3D61)
-Thursday, October 29th 2015
-From 2-4pm
+ Thursday, October 29th 2015
+ From 2-4pm
 
 *Student Center(2200C)
-Sunday, November 1st 2015
-From 8-10pm
+ Sunday, November 1st 2015
+ From 8-10pm
  
 *Memorial Union(room N234)
-Wednesday, November 4th 2015
-From 8-10pm
+ Wednesday, November 4th 2015
+ From 8-10pm
 
 *Animal Science(once)
 
