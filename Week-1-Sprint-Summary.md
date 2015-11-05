@@ -20,6 +20,16 @@ Connor James - Spent time working on the backend logic for the login and account
 
 Austin Guffey - Configured Byet account. Created account.php and home.php. They are functional, but not exactly aesthetically pleasing quite yet.
 
+## **Team Members**
+Burhan Ali
+Connor James
+Austin Guffey
+Adam Newland
+Chris Carter
+Alex Berger
+Alex Matseshe
+Maria Haag 
+
 ## **Meeting Location/Time**
 Ellis (First floor)
 Monday, October 26th 2015
