@@ -20,6 +20,10 @@ Connor James - Spent time working on the backend logic for the login and account
 
 Austin Guffey - Configured Byet account. Created account.php and home.php. They are functional, but not exactly aesthetically pleasing quite yet.
 
+## **Table of contents**
+* Sprint 1 
+* Exercise 2
+
 ## **Team Members**
 * Burhan Ali
 * Connor James
