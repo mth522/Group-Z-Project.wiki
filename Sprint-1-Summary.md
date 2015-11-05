@@ -3,8 +3,8 @@
 ***
 
 ## _Week 1 To-Do_
-* Organization -> Sprint Doc- Maria Haag
-* Organization -> GIT Repo- Maria Haag
+* Organization -> Sprint Doc- Maria Haag  
+* Organization -> GIT Repo- Maria Haag  
 
 * Environment/Framework Setup -> Alex Berger, Chris Carter, Maria Haag, Adam Newland
 
