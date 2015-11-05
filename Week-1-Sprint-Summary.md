@@ -15,7 +15,10 @@ Alex Berger, Chris Carter, Maria Haag, Connor James, Adam Newland
 
 ## **Meetings**
  We met 5 times  
- Ellis(3 times)
- Student Center(once)
- Memorial Union(once)
+ 
+Ellis(3 times)
+ 
+Student Center(once)
+ 
+Memorial Union(once)
 
