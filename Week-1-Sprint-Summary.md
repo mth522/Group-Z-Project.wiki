@@ -16,6 +16,8 @@ Alex B - Worked on the mind numbing task of trying to figure out a very comprehe
 
 Adam Newland - Spent many hours trying to figure out vagrant and proper installation and use of the VMs. Tested a PHP class to generate PDF files for the users to print out to obtain signatures
 
+Connor James - Spent time working on the backend logic for the login and account creation pages. Also making suggestions regarding tables in the database.sql file.
+
 ## **Meetings**
  We met 6 times  
  
