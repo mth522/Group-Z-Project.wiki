@@ -4,15 +4,13 @@
 
 ## _Week 1 To-Do_
 * Organization -> Sprint Doc- Maria Haag  
-* Organization -> GIT Repo- Maria Haag  
-
-* Environment/Framework Setup -> Alex Berger, Chris Carter, Maria Haag, Adam Newland
-
-* UI- Create homepage- Strictly Front End-> Austin Guffey
-* UI- "Digitize" Login Page- Strictly Front End-> Burhan Ali
-* UI- "Digitize" Create Account Page- Strictly Front End -> Austin Guffey
-* UI- "Digitize" Application Request Form-Strictly Front End -> Alex Matseshe
-* UI- "Digitize" Request Options Page- Strictly Front End -> Alex Matseshe
+* Organization -> GIT Repo- Maria Haag   
+* Environment/Framework Setup -> Alex Berger, Chris Carter, Maria Haag, Adam Newland   
+* UI- Create homepage- Strictly Front End-> Austin Guffey  
+* UI- "Digitize" Login Page- Strictly Front End-> Burhan Ali   
+* UI- "Digitize" Create Account Page- Strictly Front End -> Austin Guffey   
+* UI- "Digitize" Application Request Form-Strictly Front End -> Alex Matseshe  
+* UI- "Digitize" Request Options Page- Strictly Front End -> Alex Matseshe   
 
 * DB- Login DB -> Chris Carter 
 * DB- Bio DB -> Chris Carter
