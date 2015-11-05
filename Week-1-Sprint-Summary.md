@@ -10,14 +10,18 @@ Austin Guffey created the home.php and account.php
 
 Alex Berger, Chris Carter, Maria Haag, Connor James, Adam Newland
 
+Maria Haag- Worked on framework integration.  
+
 Chris Carter - Worked on the database and back end. Created the database tables in database.sql, made a test registration.php and error.php page, set up CodeIgniter to be used with byet (out SAAS), and configured the database and created a test database page on byet. (http://teamz.byethost7.com/CodeIgniter/CodeIgniter-3.0.3/index.php/news)
 
 ## **Meetings**
- We met 5 times  
+ We met 6 times  
  
 Ellis(3 times)
  
 Student Center(once)
  
 Memorial Union(once)
+
+Animal Science(once)
 
