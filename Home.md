@@ -1,4 +1,4 @@
-# **Welcome to the Group-Z Wiki!**
+[Group Meetings](https://github.com/mth522/Group-Z-Project/wiki/Meetings-Location-Time-Attendees)# **Welcome to the Group-Z Wiki!**
 This page summarizes all activities related to our end-of-semester group project.
 
 ## **The Project- MU STUDENT APPLICATIONS SECURITY REQUEST SYSTEM**
