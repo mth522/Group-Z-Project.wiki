@@ -1,4 +1,4 @@
-# **Welcome to the Group-Z-Project wiki!**
+# **Welcome to the Group-Z Wiki!**
 This page summarizes all activities related to our end-of-semester group project.
 
 ## **The Project- MU STUDENT APPLICATIONS SECURITY REQUEST SYSTEM**
