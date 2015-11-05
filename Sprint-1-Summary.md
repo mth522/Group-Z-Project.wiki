@@ -2,7 +2,7 @@
 
 ***
 
-## _Week 1 To-DO_
+## _Week 1 To-Do_
 * Organization -> Sprint Doc- Maria Haag
 * Organization -> GIT Repo- Maria Haag
 
