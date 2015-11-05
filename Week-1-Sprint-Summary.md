@@ -16,6 +16,8 @@ Chris Carter - Worked on the database and back end. Created the database tables 
 
 Alex B - Worked on the mind numbing task of trying to figure out a very comprehensive framework cakePhp however I was able to get it set up and connected to the database, the problem would be to make it work on everybody else's machine since it wasn't very easy to share the framework.  I have also been trying to figure out how to easily share vm's with vagrant.
 
+Adam Newland - Spent many hours trying to figure out vagrant and proper installation and use of the VMs. Tested a PHP class to generate PDF files for the users to print out to obtain signatures
+
 ## **Meetings**
  We met 6 times  
  
