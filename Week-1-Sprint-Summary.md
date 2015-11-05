@@ -20,14 +20,26 @@ Connor James - Spent time working on the backend logic for the login and account
 
 Austin Guffey - Configured Byet account. Created account.php and home.php. They are functional, but not exactly aesthetically pleasing quite yet.
 
-## **Meetings**
- We met 6 times  
+## **Meeting Location/Time**
+Ellis (First floor)
+Monday, October 26th 2015
+From 5-7pm
+
+Ellis (room 3D61)
+Tuesday, October 27th 2015
+From 5-7pm
+
+Ellis (room 3D61)
+Thursday, October 29th 2015
+From 2-4pm
+
+Student Center(2200C)
+Sunday, November 1st 2015
+From 8-10pm
  
-Ellis(3 times)
- 
-Student Center(once)
- 
-Memorial Union(once)
+Memorial Union(room N234)
+Wednesday, November 4th 2015
+From 8-10pm
 
 Animal Science(once)
 
