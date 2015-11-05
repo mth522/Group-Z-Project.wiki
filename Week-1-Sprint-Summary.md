@@ -1,19 +1,7 @@
-**PHP and HTML pages**
+## **PHP and HTML pages**
 
-Austin Guffey
-***
+Austin Guffey, Alex Matseshe, Burhan Ali
 
-Alex Matseshe
-***
+## **Database creation and framework**
 
-Burhan Ali
-***
-
-
-**Database creation and framework**
-
-Chris Carter
-Adam Newland
-Connor James
-Alex Berger
-Maria Haag
+Alex Berger, Chris Carter, Maria Haag, Connor James, Adam Newland
