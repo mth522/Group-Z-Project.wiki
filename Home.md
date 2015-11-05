@@ -1,1 +1,8 @@
-Welcome to the Group-Z-Project wiki!
+# **Welcome to the Group-Z-Project wiki!**
+This page summarizes all activities related to our end-of-semester group project.
+
+## **The Project- MU STUDENT APPLICATIONS SECURITY REQUEST SYSTEM**
+
+MU SIS has requested an electronic means of entering security requests that accommodates the five systems which the current system serves--myZou, Conduct Coordinator, MU Connect, OrgSync, and Instructor Course Evaluations.  This system must be easily expanded for future incorporation of other applications.  Furthermore, this software must store entered data for future reference.  
+
+### **CONTENT LINKS**
