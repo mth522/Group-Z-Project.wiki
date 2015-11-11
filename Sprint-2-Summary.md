@@ -7,6 +7,8 @@ FUNCTION- Login/Logout Registration-> Chris Carter/Austin Guffey
 
 github files: https://github.com/mth522/Group-Z-Project/tree/master/CodeIgniter%20files
 
+githash commit: https://github.com/mth522/Group-Z-Project/commit/c6a3114de512bf8c8a218cfae25176c29278cdfe
+
 link: http://teamz.byethost7.com/CodeIgniter/CodeIgniter-3.0.3/index.php/pages/view/home?ckattempt=1
 
 FUNCTION- Connect Login UI to Login DB -> BACKLOG FROM WEEK 1 -> Connor James   
