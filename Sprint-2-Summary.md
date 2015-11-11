@@ -4,8 +4,10 @@
 UI- Add Template to Forms -> Maria Haag   
 
 FUNCTION- Login/Logout Registration-> Chris Carter/Austin Guffey
-\ngithub files: https://github.com/mth522/Group-Z-Project/tree/master/CodeIgniter%20files
-\nlink: http://teamz.byethost7.com/CodeIgniter/CodeIgniter-3.0.3/index.php/pages/view/home?ckattempt=1
+
+github files: https://github.com/mth522/Group-Z-Project/tree/master/CodeIgniter%20files
+
+link: http://teamz.byethost7.com/CodeIgniter/CodeIgniter-3.0.3/index.php/pages/view/home?ckattempt=1
 FUNCTION- Connect Login UI to Login DB -> BACKLOG FROM WEEK 1 -> Connor James   
 FUNCTION- Connect Create Account UI to Bio DB -> BACKLOG FROM WEEK 1 -> Austin Guffey   
 FUNCTION- Bio DB Autofills Form -> Alex Matseshe   
