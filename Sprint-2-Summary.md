@@ -17,6 +17,10 @@ FUNCTION- Bio DB Autofills Form -> Alex Matseshe
 FUNCTION- Request Options Form to myZou.html -> BACKLOG FROM WEEK 1 -> Burhan Ali    
 FUNCTION- Connect Submitted Form DB to PDF Generator -> Alex Berger   
 
+github files: https://github.com/mth522/Group-Z-Project/tree/master/pdfController 
+
+githash commit: https://github.com/mth522/Group-Z-Project/commit/cba5bd3712d14bdbe564dc01565c2b1b7d141924
+
 OUTPUT- Submitted Form PDF -> Adam Newland, Maria Haag  
 
 
