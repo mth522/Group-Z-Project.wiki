@@ -38,6 +38,11 @@
 * From 8:30 - 10pm
 * Attendees: Maria Haag and Alex Berger
 
+##**ITAP**##
+*Thursday, November 5th 2015
+*From 2-4pm
+*Attendees: Maria Haag, Chris Carter, Alex Berger, Connor James, Adam Newland, Burhan Ali, Austin Guffey, Alex Matseshe
+
 ## **Student Center(Room 2204)**
 * Tuesday, November 10th 2015
 * From 6:30-8pm
