@@ -30,3 +30,4 @@ OUTPUT- Submitted Form PDF -> Adam Newland, Maria Haag
 
 
 ### Week 2 General Feedback
+We made a lot of progress this week. Pieces are starting to fit together, but there is still a lot of work ahead. Our group continues to be good about meeting multiple times throughout the week. Team Z rulez.
