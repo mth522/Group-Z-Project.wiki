@@ -10,4 +10,4 @@ MU SIS has requested an electronic means of entering security requests that acco
 [Group Meetings](https://github.com/mth522/Group-Z-Project/wiki/Meetings)   
 [Exercise 2](https://github.com/mth522/Group-Z-Project/wiki/Team-Z-Exercise-2)      
 [Sprint 1 Summary](https://github.com/mth522/Group-Z-Project/wiki/Sprint-1-Summary) 
-[Sprint 2 Summary](https://github.com/mth522/Group-Z-Project/wiki/Sprint-2-Summary)
+[Sprint 2 Summary](https://github.com/mth522/Group-Z-Project/wiki/Sprint-2-Summary) 
