@@ -5,6 +5,8 @@
 ## Week 2 TO-DO
 UI- Add Template to Forms -> Maria Haag   
 
+https://github.com/mth522/Group-Z-Project/commit/90125401eb237dfc26e8035cca6e9de9b13a6b1e
+
 FUNCTION- Login/Logout Registration-> Chris Carter/Austin Guffey
 
 github files: https://github.com/mth522/Group-Z-Project/tree/master/CodeIgniter%20files
