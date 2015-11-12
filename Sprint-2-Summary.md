@@ -14,7 +14,7 @@ link: http://teamz.byethost7.com/CodeIgniter/CodeIgniter-3.0.3/index.php/pages/v
 FUNCTION- Connect Login UI to Login DB -> BACKLOG FROM WEEK 1 -> Connor James   
 FUNCTION- Connect Create Account UI to Bio DB -> BACKLOG FROM WEEK 1 -> Austin Guffey   
 FUNCTION- Bio DB Autofills Form -> Alex Matseshe   
-FUNCTION- Request Options Form to myZou.html -> BACKLOG FROM WEEK 1 -> Burhan Ali    
+FUNCTION- Request Options Form to myZou.html -> BACKLOG FROM WEEK 1 -> Burhan Ali https://github.com/mth522/Group-Z-Project/blob/baab74/requests.php    
 FUNCTION- Connect Submitted Form DB to PDF Generator -> Alex Berger   
 
 github files: https://github.com/mth522/Group-Z-Project/tree/master/pdfController 
