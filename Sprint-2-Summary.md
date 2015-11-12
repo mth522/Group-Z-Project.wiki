@@ -1,5 +1,7 @@
 #Sprint 2
 
+(All meeting information posted here: [Group Meetings](https://github.com/mth522/Group-Z-Project/wiki/Meetings)
+
 ## Week 2 TO-DO
 UI- Add Template to Forms -> Maria Haag   
 
