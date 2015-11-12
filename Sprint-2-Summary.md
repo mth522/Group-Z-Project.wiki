@@ -30,5 +30,5 @@ OUTPUT- Submitted Form PDF -> Adam Newland, Maria Haag
 
 
 ### Week 2 General Feedback
-We made a lot of progress this week. Pieces are starting to fit together, but there is still a lot of work ahead. Our group continues to be good about meeting multiple times throughout the week. We need to be better about sharing files we are currently working on with eachother, as well as our file organization (putting files in the correct place in our framework, both on github and our PaaS).
-BUT, Team Z rulez.
+We made a lot of progress this week. Pieces are starting to fit together, but there is still a lot of work ahead. Our group continues to be good about meeting multiple times throughout the week. We need to be better about sharing files we are currently working on with eachother, as well as our file organization (putting files in the correct place in our framework, both on github and our PaaS).    
+Team Z rulez.
