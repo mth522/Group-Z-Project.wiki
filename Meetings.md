@@ -49,7 +49,7 @@
 * Attendees: Chris Carter, Connor James, Alex Berger, Adam Newland, Austin Guffey, Maria Haag and Burhan Ali 
 
  
-## **Student (First Floor)**
+## **Student Center(First Floor)**
 * Monday, November 16th 2015
 * From 8-9pm
 * Attendees: Connor James, Burhan Ali, Alex Berger, Alex Matseshe, Austin Guffey, and Maria Haag
