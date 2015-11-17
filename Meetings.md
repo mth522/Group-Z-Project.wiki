@@ -46,6 +46,10 @@
 ## **Student Center(Room 2204)**
 * Tuesday, November 10th 2015
 * From 6:30-8pm
-* Attendees: Chris Carter, Connor James, Alex Berger, Adam Newland, Austin Guffey, Maria Haag and Burhan Ali  
+* Attendees: Chris Carter, Connor James, Alex Berger, Adam Newland, Austin Guffey, Maria Haag and Burhan Ali 
 
-
+ 
+## **Student (First Floor)**
+* Monday, November 16th 2015
+* From 8-9pm
+* Attendees: Connor James, Burhan Ali, Alex Berger, Alex Matseshe, Austin Guffey, and Maria Haag
