@@ -1,5 +1,5 @@
 #Sprint 3#
-(All meeting information posted here: Group Meetings)
+(All meeting information posted here: [Group Meetings](https://github.com/mth522/Group-Z-Project/wiki/Meetings))
 
 ##To Do##
 *Autofill requests page needs done....
