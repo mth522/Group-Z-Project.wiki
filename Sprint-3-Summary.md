@@ -11,7 +11,7 @@ Burhan - Request Options Form - https://github.com/mth522/Group-Z-Project/commit
 
 Connor- Login to database
 
-Austin- Login page needs hash/salt
+Austin- Part of the code in Chris' commit
 
 Adam- PDF Update 
 https://github.com/mth522/Group-Z-Project/commit/9856df0c9bff8a97a776428887cfa1745c75c1db
