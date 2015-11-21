@@ -13,7 +13,8 @@ Connor- Login to database
 
 Austin- Login page needs hash/salt
 
-Adam- PDF Update
+Adam- PDF Update 
+https://github.com/mth522/Group-Z-Project/commit/9856df0c9bff8a97a776428887cfa1745c75c1db
 
 Chris- Database Login 
 https://github.com/mth522/Group-Z-Project/tree/cjc455/Codeigniter%20from%20chris
