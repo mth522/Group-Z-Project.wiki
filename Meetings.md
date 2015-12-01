@@ -58,3 +58,9 @@
 *Tuesday, November 19th 2015    
 *From 3-3:30pm   
 *Attendees: Connor James, Burhan Ali, Alex Berger, Alex Matseshe, Austin Guffey, Maria Haag, Adam Newland, and Chris Carter
+
+## **Arts & Science**    
+*Monday, November 30th 2015    
+*From 8-10pm   
+*Attendees: Connor James, Burhan Ali, Alex Berger, Alex Matseshe, Austin Guffey, Maria Haag, Adam Newland, and Chris Carter
+
