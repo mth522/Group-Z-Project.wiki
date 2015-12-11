@@ -5,7 +5,10 @@ This page summarizes all activities related to our end-of-semester group project
 
 MU SIS has requested an electronic means of entering security requests that accommodates the five systems which the current system serves--myZou, Conduct Coordinator, MU Connect, OrgSync, and Instructor Course Evaluations.  This system must be easily expanded for future incorporation of other applications.  Furthermore, this software must store entered data for future reference.  
 
-### **CONTENT LINKS**
+### **Design Remarks**
+We have a user account creation page because we wanted to show that we could take input data and put it in our database.  In the real system this data would come from the Mizzou database so the page would not be necessary.  We also allow users to input their FERPA score--again this would not be the case in the real system.
+
+#### **CONTENT LINKS**
 [Group Role Summary](https://github.com/mth522/Group-Z-Project/wiki/Team-and-Role-Summary)     
 [Group Meetings](https://github.com/mth522/Group-Z-Project/wiki/Meetings)   
 [Exercise 2](https://github.com/mth522/Group-Z-Project/wiki/Team-Z-Exercise-2)      
