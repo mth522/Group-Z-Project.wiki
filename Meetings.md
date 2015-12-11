@@ -64,3 +64,7 @@
 * From 8-10pm   
 * Attendees: Connor James, Burhan Ali, Alex Berger, Alex Matseshe, Austin Guffey, Maria Haag, Adam Newland, and Chris Carter
 
+##**Student Center**
+* Thursday, December 10th 2015
+* From 2-3 pm
+* Attendees: Connor James, Burhan Ali, Alex Berger, Maria Haag, Adam Newland, and Chris Carter
