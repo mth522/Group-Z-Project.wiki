@@ -15,3 +15,6 @@ We have a user account creation page because we wanted to show that we could tak
 [Sprint 1 Summary](https://github.com/mth522/Group-Z-Project/wiki/Sprint-1-Summary)   
 [Sprint 2 Summary](https://github.com/mth522/Group-Z-Project/wiki/Sprint-2-Summary)    
 [Sprint 3 Summary](https://github.com/mth522/Group-Z-Project/wiki/Sprint-3-Summary) 
+
+#### **LINK TO WEB APP**
+http://teamz.byethost7.com/CodeIgniter/CodeIgniter-3.0.3/index.php/pages/view/login
