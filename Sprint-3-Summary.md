@@ -12,7 +12,7 @@ Burhan - Request Options Form - https://github.com/mth522/Group-Z-Project/commit
 
 Connor- Login to database
 
-Austin- Part of the code in Chris' commit
+Austin- Part of the code in Chris' commit  
 edit account page - https://github.com/mth522/Group-Z-Project/commit/deab1b3549738b7c993ffa84026c35deacd6b3b4
 
 Adam- PDF Update 
