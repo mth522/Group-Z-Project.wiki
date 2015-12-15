@@ -1,1 +1,1 @@
-![Admin Sequence Diagram](https://github.com/mth522/Group-Z-Project/blob/master/AdminSequenceDiagram.png)
+![Admin Sequence Diagram](https://github.com/mth522/Group-Z-Project/blob/master/Diagrams/AdminSequenceDiagram.png)
