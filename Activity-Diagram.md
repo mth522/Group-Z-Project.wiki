@@ -1,1 +1,1 @@
-![](https://github.com/mth522/Group-Z-Project/blob/master/diagrams/act_diagram.png)
+![](https://github.com/mth522/Group-Z-Project/blob/master/Diagrams/act_diagram.png)
