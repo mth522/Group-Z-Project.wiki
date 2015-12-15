@@ -1,1 +1,1 @@
-![Use Case Diagram](https://github.com/mth522/Group-Z-Project/blob/master/Use-Case.png)
+![Use Case Diagram](https://github.com/mth522/Group-Z-Project/blob/master/Diagrams/Use-Case.png)
