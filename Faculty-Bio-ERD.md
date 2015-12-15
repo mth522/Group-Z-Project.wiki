@@ -1,1 +1,1 @@
-![](https://github.com/mth522/Group-Z-Project/blob/master/Project_Bio_ERD.png)
+![](https://github.com/mth522/Group-Z-Project/blob/master/Diagrams/Project_Bio_ERD.png)
